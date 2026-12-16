@@ -1,5 +1,7 @@
 # Attic
 
+![Attic](docs/attic-screenshot.png)
+
 A Mac app for reading and searching old Outlook mail archives (.pst and .ost files).
 
 
